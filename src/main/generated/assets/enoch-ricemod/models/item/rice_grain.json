@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "enoch-ricemod:item/rice_grain"
+  }
+}

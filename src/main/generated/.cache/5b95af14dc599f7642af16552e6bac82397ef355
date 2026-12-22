@@ -1,0 +1,17 @@
+// 26.1.2	-999999999-01-01T00:00:00	enoch-ricemod/Model Definitions
+200877b205f0880ed6acf071e3a42d6150a72b8f assets/enoch-ricemod/blockstates/rice_block.json
+e192b3c404bec3eca117777b6eeb3961d42a31ee assets/enoch-ricemod/blockstates/rice_crop.json
+caff50064fcd8c5b45726b9ed4e573266f479660 assets/enoch-ricemod/items/rice_block.json
+c57770541f584f1ac3f5e29c908d00452d1169c7 assets/enoch-ricemod/items/rice_grain.json
+1ec5f9ee2e4119d1dffd5e3d091e52e760adaabe assets/enoch-ricemod/items/rice_seeds.json
+8dee3d43bea3c71d61d4d3369e0644639bbc3636 assets/enoch-ricemod/models/block/rice_block.json
+2394f95f75f17a3245e0f90cd5fbe6e55ef0d08b assets/enoch-ricemod/models/block/rice_crop_stage0.json
+713e5aa63b5a828ad18450d2923b000cb5db6ab2 assets/enoch-ricemod/models/block/rice_crop_stage1.json
+e3d4a141e8d3ecbad1329adeacbe8677bc67aed3 assets/enoch-ricemod/models/block/rice_crop_stage2.json
+58b4daa321b55783020d17ddb4a858508e608765 assets/enoch-ricemod/models/block/rice_crop_stage3.json
+feee5ca2ede37c414bc8f64b2ccb6622649d6646 assets/enoch-ricemod/models/block/rice_crop_stage4.json
+cb81e551e5f7e1d647109452be7ad4fa5dcdee16 assets/enoch-ricemod/models/block/rice_crop_stage5.json
+8ea74e1c3914a1f27cc9d036a8e93fa940cfb70e assets/enoch-ricemod/models/block/rice_crop_stage6.json
+6cdf893a17491799a1f0ad89c395bc95832f22a4 assets/enoch-ricemod/models/block/rice_crop_stage7.json
+39d2e8717017bdca823eeaa6e3f2a6e6b09a0bc5 assets/enoch-ricemod/models/item/rice_grain.json
+f8165c5ae5aeea762ca05a7d9a9481c9efc78fcf assets/enoch-ricemod/models/item/rice_seeds.json

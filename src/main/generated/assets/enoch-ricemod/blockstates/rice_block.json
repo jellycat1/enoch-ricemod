@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "enoch-ricemod:block/rice_block"
+    }
+  }
+}

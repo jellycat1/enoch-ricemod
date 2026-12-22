@@ -20,6 +20,9 @@
 		],
 		"client": [
 			"enoch.enochricemod.client.EnochRicemodClient"
+		],
+		"fabric-datagen": [
+			"enoch.enochricemod.client.datagen.EnochRicemodDataGenerator"
 		]
 	},
 	"mixins": [

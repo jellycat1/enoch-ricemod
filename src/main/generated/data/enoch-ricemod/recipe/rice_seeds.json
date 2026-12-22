@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:wheat_seeds",
+    "minecraft:white_dye"
+  ],
+  "result": {
+    "id": "enoch-ricemod:rice_seeds"
+  }
+}
